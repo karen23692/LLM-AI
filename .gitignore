@@ -1,0 +1,16 @@
+# Archivos de entorno y credenciales
+.env
+*.env
+
+# Entorno virtual
+venv/
+.env/
+__pycache__/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de configuración local (opcional)
+*.log
+*.pyc
